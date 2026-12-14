@@ -9,7 +9,7 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 **A live notifier for Kick.com viewers.** Get a desktop alert the moment a channel you follow goes live, even with no Kick tab open.
 
 <p>
-  <a href="https://chromewebstore.google.com/detail/dlchkgjgcmbgpbdiiipibnpjfhipkbac"><img alt="Chrome Web Store users" src="https://img.shields.io/chrome-web-store/users/dlchkgjgcmbgpbdiiipibnpjfhipkbac?label=Chrome&logo=googlechrome&logoColor=white&color=53fc18"></a>
+  <a href="https://chromewebstore.google.com/detail/dlchkgjgcmbgpbdiiipibnpjfhipkbac"><img alt="Available on Chrome Web Store" src="https://img.shields.io/badge/Chrome-available-53fc18?logo=googlechrome&logoColor=white"></a>
   <a href="https://chromewebstore.google.com/detail/dlchkgjgcmbgpbdiiipibnpjfhipkbac"><img alt="Chrome Web Store rating" src="https://img.shields.io/chrome-web-store/rating/dlchkgjgcmbgpbdiiipibnpjfhipkbac?label=rating&color=53fc18"></a>
   <a href="https://addons.mozilla.org/firefox/addon/kickalert/"><img alt="Firefox Add-ons users" src="https://img.shields.io/amo/users/kickalert?label=Firefox&logo=firefoxbrowser&logoColor=white&color=53fc18"></a>
   <a href="https://microsoftedge.microsoft.com/addons/detail/eojjllomnackghkodhhfnpncdmfdhica"><img alt="Available on Microsoft Edge Add-ons" src="https://img.shields.io/badge/Edge-available-53fc18?logo=microsoftedge&logoColor=white"></a>
@@ -33,7 +33,7 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 **A downloader for Reddit.** Adds a Download button to every post: images, galleries, videos with sound, GIFs, Redgifs and Imgur links.
 
 <p>
-  <a href="https://chromewebstore.google.com/detail/ejkhdjmfnmcjclhpecgoiabcigmmpkia"><img alt="Chrome Web Store users" src="https://img.shields.io/chrome-web-store/users/ejkhdjmfnmcjclhpecgoiabcigmmpkia?label=Chrome&logo=googlechrome&logoColor=white&color=FF4500"></a>
+  <a href="https://chromewebstore.google.com/detail/ejkhdjmfnmcjclhpecgoiabcigmmpkia"><img alt="Available on Chrome Web Store" src="https://img.shields.io/badge/Chrome-available-FF4500?logo=googlechrome&logoColor=white"></a>
   <a href="https://addons.mozilla.org/firefox/addon/grabpost-downloader-for-reddit/"><img alt="Firefox Add-ons users" src="https://img.shields.io/amo/users/grabpost-downloader-for-reddit?label=Firefox&logo=firefoxbrowser&logoColor=white&color=FF4500"></a>
   <a href="https://github.com/segelferd/grabpost/blob/main/CHANGELOG.md"><img alt="Latest version" src="https://img.shields.io/github/manifest-json/v/segelferd/grabpost?label=version&color=555"></a>
 </p>
