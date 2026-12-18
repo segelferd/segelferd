@@ -11,7 +11,7 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 <p>
   <a href="https://chromewebstore.google.com/detail/dlchkgjgcmbgpbdiiipibnpjfhipkbac"><img alt="Chrome Web Store users" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsegelferd%2Fsegelferd%2Fmain%2Fbadges%2Fkickalert-chrome.json"></a>
   <a href="https://chromewebstore.google.com/detail/dlchkgjgcmbgpbdiiipibnpjfhipkbac"><img alt="Chrome Web Store rating" src="https://img.shields.io/chrome-web-store/rating/dlchkgjgcmbgpbdiiipibnpjfhipkbac?label=rating&color=53fc18"></a>
-  <a href="https://addons.mozilla.org/firefox/addon/kickalert/"><img alt="Firefox Add-ons users" src="https://img.shields.io/amo/users/kickalert?label=Firefox&logo=firefoxbrowser&logoColor=white&color=53fc18"></a>
+  <a href="https://addons.mozilla.org/firefox/addon/kickalert/"><img alt="Firefox Add-ons users" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Faddons.mozilla.org%2Fapi%2Fv5%2Faddons%2Faddon%2Fkickalert%2F&query=%24.average_daily_users&suffix=%20users&label=Firefox&logo=firefoxbrowser&logoColor=white&color=53fc18"></a>
   <a href="https://microsoftedge.microsoft.com/addons/detail/eojjllomnackghkodhhfnpncdmfdhica"><img alt="Available on Microsoft Edge Add-ons" src="https://img.shields.io/badge/Edge-available-53fc18?logo=microsoftedge&logoColor=white"></a>
   <a href="https://github.com/segelferd/kick-alert/blob/main/CHANGELOG.md"><img alt="Latest version" src="https://img.shields.io/github/manifest-json/v/segelferd/kick-alert?label=version&color=555"></a>
 </p>
@@ -35,7 +35,7 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ejkhdjmfnmcjclhpecgoiabcigmmpkia"><img alt="Chrome Web Store users" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsegelferd%2Fsegelferd%2Fmain%2Fbadges%2Fgrabpost-chrome.json"></a>
-  <a href="https://addons.mozilla.org/firefox/addon/grabpost-downloader-for-reddit/"><img alt="Firefox Add-ons users" src="https://img.shields.io/amo/users/grabpost-downloader-for-reddit?label=Firefox&logo=firefoxbrowser&logoColor=white&color=FF4500"></a>
+  <a href="https://addons.mozilla.org/firefox/addon/grabpost-downloader-for-reddit/"><img alt="Firefox Add-ons users" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Faddons.mozilla.org%2Fapi%2Fv5%2Faddons%2Faddon%2Fgrabpost-downloader-for-reddit%2F&query=%24.average_daily_users&suffix=%20users&label=Firefox&logo=firefoxbrowser&logoColor=white&color=FF4500"></a>
   <a href="https://github.com/segelferd/grabpost/blob/main/CHANGELOG.md"><img alt="Latest version" src="https://img.shields.io/github/manifest-json/v/segelferd/grabpost?label=version&color=555"></a>
 </p>
 
