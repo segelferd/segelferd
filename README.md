@@ -9,7 +9,7 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 **A live notifier for Kick.com viewers.** Get a desktop alert the moment a channel you follow goes live, even with no Kick tab open.
 
 <p>
-  <a href="https://chromewebstore.google.com/detail/dlchkgjgcmbgpbdiiipibnpjfhipkbac"><img alt="Available on Chrome Web Store" src="https://img.shields.io/badge/Chrome-available-53fc18?logo=googlechrome&logoColor=white"></a>
+  <a href="https://chromewebstore.google.com/detail/dlchkgjgcmbgpbdiiipibnpjfhipkbac"><img alt="Chrome Web Store users" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsegelferd%2Fsegelferd%2Fmain%2Fbadges%2Fkickalert-chrome.json"></a>
   <a href="https://chromewebstore.google.com/detail/dlchkgjgcmbgpbdiiipibnpjfhipkbac"><img alt="Chrome Web Store rating" src="https://img.shields.io/chrome-web-store/rating/dlchkgjgcmbgpbdiiipibnpjfhipkbac?label=rating&color=53fc18"></a>
   <a href="https://addons.mozilla.org/firefox/addon/kickalert/"><img alt="Firefox Add-ons users" src="https://img.shields.io/amo/users/kickalert?label=Firefox&logo=firefoxbrowser&logoColor=white&color=53fc18"></a>
   <a href="https://microsoftedge.microsoft.com/addons/detail/eojjllomnackghkodhhfnpncdmfdhica"><img alt="Available on Microsoft Edge Add-ons" src="https://img.shields.io/badge/Edge-available-53fc18?logo=microsoftedge&logoColor=white"></a>
@@ -19,6 +19,7 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 - **Live alerts** for followed channels, plus raids, stream end and category changes, each with its own sound
 - **Smart filters**: category, title words or a minimum viewer count, with an alert if a stream starts matching later
 - **Missed-stream summary** after a pause or Do Not Disturb
+- **Kick rewards**: an alert when a reward is ready, a streak reminder, and optional auto-claim that shows what you won
 - **Auto-launch**: chosen channels open in a new tab, at your last volume level
 - **Chat radar**: get pinged when your name or chosen words show up in chat
 - **Multi-stream**: up to 4 streams in one tab
@@ -33,7 +34,7 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 **A downloader for Reddit.** Adds a Download button to every post: images, galleries, videos with sound, GIFs, Redgifs and Imgur links.
 
 <p>
-  <a href="https://chromewebstore.google.com/detail/ejkhdjmfnmcjclhpecgoiabcigmmpkia"><img alt="Available on Chrome Web Store" src="https://img.shields.io/badge/Chrome-available-FF4500?logo=googlechrome&logoColor=white"></a>
+  <a href="https://chromewebstore.google.com/detail/ejkhdjmfnmcjclhpecgoiabcigmmpkia"><img alt="Chrome Web Store users" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsegelferd%2Fsegelferd%2Fmain%2Fbadges%2Fgrabpost-chrome.json"></a>
   <a href="https://addons.mozilla.org/firefox/addon/grabpost-downloader-for-reddit/"><img alt="Firefox Add-ons users" src="https://img.shields.io/amo/users/grabpost-downloader-for-reddit?label=Firefox&logo=firefoxbrowser&logoColor=white&color=FF4500"></a>
   <a href="https://github.com/segelferd/grabpost/blob/main/CHANGELOG.md"><img alt="Latest version" src="https://img.shields.io/github/manifest-json/v/segelferd/grabpost?label=version&color=555"></a>
 </p>
@@ -53,7 +54,7 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 
 ### 🌱 Right now
 
-KickAlert 2.6.2 is rolling out to Chrome, Firefox and Edge, with Opera next. GrabPost is now live on the Chrome Web Store and Firefox Add-ons.
+KickAlert 2.6.4 brings optional auto-claim for Kick rewards and keeps up with Kick's new design. GrabPost is live on the Chrome Web Store and Firefox Add-ons.
 
 Both are source-available under the [PolyForm Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0) license: free for personal and noncommercial use.
 
