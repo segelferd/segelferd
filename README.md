@@ -25,7 +25,7 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 - **Multi-stream**: up to 4 streams in one tab
 - **Optional ad blocking**, no tracking, 14 languages
 
-🌐 [Website](https://segelferd.github.io/kick-alert/) · 📦 [Source](https://github.com/segelferd/kick-alert) · 🐛 [Report an issue](https://github.com/segelferd/kick-alert/issues)
+🌐 [Website](https://segelferd.github.io/kick-alert/) · 📦 [Source](https://github.com/segelferd/kick-alert) · 💬 [Support](https://segelferd.github.io/kick-alert/issues/) · 🔒 [Privacy](https://segelferd.github.io/kick-alert/privacy/)
 
 ---
 
@@ -44,7 +44,26 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 - **Duplicate detection** by content, not just the address, for images and videos
 - **History, folder and file name templates, automatic backups**, 15 languages
 
-🌐 [Website](https://segelferd.github.io/grabpost/) · 📦 [Source](https://github.com/segelferd/grabpost) · 🐛 [Report an issue](https://github.com/segelferd/grabpost/issues)
+🌐 [Website](https://segelferd.github.io/grabpost/) · 📦 [Source](https://github.com/segelferd/grabpost) · 💬 [Support](https://segelferd.github.io/grabpost/issues/) · 🔒 [Privacy](https://segelferd.github.io/grabpost/privacy/)
+
+---
+
+### 💱 RateDeck
+
+**Live crypto, currency and gold prices in your toolbar.** A deck of price cards that switches to another source when one stops answering.
+
+<p>
+  <a href="https://chromewebstore.google.com/detail/mmdfoefgbboibaaaollodlkdcgkbfjpk"><img alt="Available on the Chrome Web Store" src="https://img.shields.io/badge/Chrome-available-3b82f6?logo=googlechrome&logoColor=white"></a>
+  <a href="https://github.com/segelferd/ratedeck/blob/main/CHANGELOG.md"><img alt="Latest version" src="https://img.shields.io/github/manifest-json/v/segelferd/ratedeck?label=version&color=555"></a>
+</p>
+
+- **Live price deck**: crypto, world currencies and metals side by side, with 24-hour change and charts up to one month
+- **Price in the toolbar icon**, plus alerts above, below or on a % move, even when the popup is closed
+- **Converter** with market rate, a fee or your own rate, also for an amount you select on any page
+- **Portfolio** with total value and profit or loss in your own currency
+- **3 to 5 independent sources** for each type of price, optional backup through Chrome sync, 5 languages
+
+🌐 [Website](https://segelferd.github.io/ratedeck/) · 📦 [Source](https://github.com/segelferd/ratedeck) · 💬 [Support](https://segelferd.github.io/ratedeck/issues/) · 🔒 [Privacy](https://segelferd.github.io/ratedeck/privacy/)
 
 ---
 
@@ -54,9 +73,9 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 
 ### 🌱 Right now
 
-KickAlert 2.6.4 brings optional auto-claim for Kick rewards and keeps up with Kick's new design. GrabPost is live on the Chrome Web Store and Firefox Add-ons.
+KickAlert is live on the Chrome Web Store, Firefox Add-ons and Microsoft Edge Add-ons. GrabPost is live on the Chrome Web Store and Firefox Add-ons. RateDeck is live on the Chrome Web Store.
 
-Both are source-available under the [PolyForm Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0) license: free for personal and noncommercial use.
+All three are source-available under the [PolyForm Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0) license: free for personal and noncommercial use.
 
 ---
 
