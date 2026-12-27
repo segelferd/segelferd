@@ -10,20 +10,16 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 
 <p>
   <a href="https://chromewebstore.google.com/detail/dlchkgjgcmbgpbdiiipibnpjfhipkbac"><img alt="Chrome Web Store users" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsegelferd%2Fsegelferd%2Fmain%2Fbadges%2Fkickalert-chrome.json"></a>
-  <a href="https://chromewebstore.google.com/detail/dlchkgjgcmbgpbdiiipibnpjfhipkbac"><img alt="Chrome Web Store rating" src="https://img.shields.io/chrome-web-store/rating/dlchkgjgcmbgpbdiiipibnpjfhipkbac?label=rating&color=53fc18"></a>
-  <a href="https://addons.mozilla.org/firefox/addon/kickalert/"><img alt="Firefox Add-ons users" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Faddons.mozilla.org%2Fapi%2Fv5%2Faddons%2Faddon%2Fkickalert%2F&query=%24.average_daily_users&suffix=%20users&label=Firefox&logo=firefoxbrowser&logoColor=white&color=53fc18"></a>
-  <a href="https://microsoftedge.microsoft.com/addons/detail/eojjllomnackghkodhhfnpncdmfdhica"><img alt="Available on Microsoft Edge Add-ons" src="https://img.shields.io/badge/Edge-available-53fc18?logo=microsoftedge&logoColor=white"></a>
+  <a href="https://addons.mozilla.org/firefox/addon/kickalert/"><img alt="Firefox Add-ons users" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsegelferd%2Fsegelferd%2Fmain%2Fbadges%2Fkickalert-firefox.json"></a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/eojjllomnackghkodhhfnpncdmfdhica"><img alt="Microsoft Edge Add-ons users" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsegelferd%2Fsegelferd%2Fmain%2Fbadges%2Fkickalert-edge.json"></a>
   <a href="https://github.com/segelferd/kick-alert/blob/main/CHANGELOG.md"><img alt="Latest version" src="https://img.shields.io/github/manifest-json/v/segelferd/kick-alert?label=version&color=555"></a>
 </p>
 
-- **Live alerts** for followed channels, plus raids, stream end and category changes, each with its own sound
-- **Smart filters**: category, title words or a minimum viewer count, with an alert if a stream starts matching later
-- **Missed-stream summary** after a pause or Do Not Disturb
+- **Live alerts**: followed channels, raids, stream end and category changes, each with its own sound, plus a summary of missed streams after a pause or Do Not Disturb
+- **Smart filters and chat radar**: category, title words or a minimum viewer count, with an alert if a stream starts matching later, and a ping when your name or chosen words show up in chat
 - **Kick rewards**: an alert when a reward is ready, a streak reminder, and optional auto-claim that shows what you won
-- **Auto-launch**: chosen channels open in a new tab, at your last volume level
-- **Chat radar**: get pinged when your name or chosen words show up in chat
-- **Multi-stream**: up to 4 streams in one tab
-- **Optional ad blocking**, no tracking, 14 languages
+- **Auto-launch and multi-stream**: chosen channels open in a new tab at your last volume level, up to 4 streams in one tab, optional ad blocking
+- **Languages and privacy**: 14 languages, no tracking, no personal data collected
 
 🌐 [Website](https://segelferd.github.io/kick-alert/) · 📦 [Source](https://github.com/segelferd/kick-alert) · 💬 [Support](https://segelferd.github.io/kick-alert/issues/) · 🔒 [Privacy](https://segelferd.github.io/kick-alert/privacy/)
 
@@ -35,14 +31,15 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 
 <p>
   <a href="https://chromewebstore.google.com/detail/ejkhdjmfnmcjclhpecgoiabcigmmpkia"><img alt="Chrome Web Store users" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsegelferd%2Fsegelferd%2Fmain%2Fbadges%2Fgrabpost-chrome.json"></a>
-  <a href="https://addons.mozilla.org/firefox/addon/grabpost-downloader-for-reddit/"><img alt="Firefox Add-ons users" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Faddons.mozilla.org%2Fapi%2Fv5%2Faddons%2Faddon%2Fgrabpost-downloader-for-reddit%2F&query=%24.average_daily_users&suffix=%20users&label=Firefox&logo=firefoxbrowser&logoColor=white&color=FF4500"></a>
+  <a href="https://addons.mozilla.org/firefox/addon/grabpost-downloader-for-reddit/"><img alt="Firefox Add-ons users" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsegelferd%2Fsegelferd%2Fmain%2Fbadges%2Fgrabpost-firefox.json"></a>
   <a href="https://github.com/segelferd/grabpost/blob/main/CHANGELOG.md"><img alt="Latest version" src="https://img.shields.io/github/manifest-json/v/segelferd/grabpost?label=version&color=555"></a>
 </p>
 
-- **Bulk download** of whole subreddits, profiles, searches and saved posts, with Reddit's rate limits respected
+- **Bulk download**: whole subreddits, profiles, searches and saved posts, with Reddit's rate limits respected
 - **Follow subreddits and users**: scheduled checks, desktop notifications, optional auto-download, up to 10 favorites checked often
-- **Duplicate detection** by content, not just the address, for images and videos
-- **History, folder and file name templates, automatic backups**, 15 languages
+- **Duplicate detection**: compares images and videos by content, not just the address
+- **Files and history**: folder and file name templates, download history, automatic backups
+- **Languages and privacy**: 15 languages, no analytics, no tracking
 
 🌐 [Website](https://segelferd.github.io/grabpost/) · 📦 [Source](https://github.com/segelferd/grabpost) · 💬 [Support](https://segelferd.github.io/grabpost/issues/) · 🔒 [Privacy](https://segelferd.github.io/grabpost/privacy/)
 
@@ -53,15 +50,15 @@ Indie developer from Istanbul. I build small browser tools and automations that 
 **Live crypto, currency and gold prices in your toolbar.** A deck of price cards that switches to another source when one stops answering.
 
 <p>
-  <a href="https://chromewebstore.google.com/detail/mmdfoefgbboibaaaollodlkdcgkbfjpk"><img alt="Available on the Chrome Web Store" src="https://img.shields.io/badge/Chrome-available-3b82f6?logo=googlechrome&logoColor=white"></a>
+  <a href="https://chromewebstore.google.com/detail/mmdfoefgbboibaaaollodlkdcgkbfjpk"><img alt="Chrome Web Store users" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsegelferd%2Fsegelferd%2Fmain%2Fbadges%2Fratedeck-chrome.json"></a>
   <a href="https://github.com/segelferd/ratedeck/blob/main/CHANGELOG.md"><img alt="Latest version" src="https://img.shields.io/github/manifest-json/v/segelferd/ratedeck?label=version&color=555"></a>
 </p>
 
 - **Live price deck**: crypto, world currencies and metals side by side, with 24-hour change and charts up to one month
-- **Price in the toolbar icon**, plus alerts above, below or on a % move, even when the popup is closed
-- **Converter** with market rate, a fee or your own rate, also for an amount you select on any page
-- **Portfolio** with total value and profit or loss in your own currency
-- **3 to 5 independent sources** for each type of price, optional backup through Chrome sync, 5 languages
+- **Toolbar price and alerts**: the price you pin in the toolbar icon, and alerts above, below or on a % move, even when the popup is closed
+- **Converter and portfolio**: market rate, a fee or your own rate, also for an amount you select on any page, and total value with profit or loss in your own currency
+- **Reliable sources**: 3 to 5 independent sources for each type of price, optional backup through Chrome sync
+- **Languages and privacy**: 5 languages, no ads, no tracking, no personal data collected
 
 🌐 [Website](https://segelferd.github.io/ratedeck/) · 📦 [Source](https://github.com/segelferd/ratedeck) · 💬 [Support](https://segelferd.github.io/ratedeck/issues/) · 🔒 [Privacy](https://segelferd.github.io/ratedeck/privacy/)
 
